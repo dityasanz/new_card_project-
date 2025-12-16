@@ -1,255 +1,239 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Daftar Kunjungan</title>
   <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-    body{
+    body {
       font-family: Arial, sans-serif;
       background-color: #0354AD;
+      padding: 0;
       margin: 0;
-      padding: 20px;  
     }
 
-    .judul{
-      font-size: 24px;
-     
-      text-align: center;
-      margin-bottom: 20px;
-      opacity: 0.8;
-      background-image: linear-gradient(to right, grey , white);
-      padding: auto;
-      border-radius: 10px;
-      margin: auto; 
-      border-color: teal;
-      border: 3px solid;
+    .header {
+      background-color: #007bff;
+      padding: 20px 0;
+      margin-bottom: 30px;
     }
+
+    .judul {
+      text-align: center;
+      color: white;
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    .navbar ul {
+      display: flex;
+      list-style: none;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar li a {
+      background-color: white;
+      color: #007bff;
+      padding: 10px 20px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+      display: block;
+      cursor: pointer;
+    }
+
+    .navbar li a:hover {
+      background-color: #555;
+      color: white;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      padding: 20px;
+      margin: 0 auto;
+    }
+
     .card {
-      width: 200px;
+      width: 220px;
       border: 5px solid white;
       border-radius: 10px;
-      background-color:#11B7EB;
-      padding: 10px;
-      gap: 10px;
+      background-color: #11B7EB;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
 
-   .card-img {
-  width: 95%;
-  height: 80%;
-  border-radius: 20px;
-  object-fit: cover;
-  margin: 5px;
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    }
 
-}
+    .card-img {
+      width: 100%;
+      height: 180px;
+      border-radius: 10px;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
 
-
-    .card-tittle {
+    .card-title {
       font-size: 18px;
-      margin: 10px 0 5px 0;
+      font-weight: bold;
+      color: white;
+      margin-bottom: 8px;
       text-align: center;
     }
 
     .card-subtitle {
       font-size: 14px;
-      color: white ;
-      margin: 0 0 10px 0;
+      color: #E8F9FF;
+      margin-bottom: 15px;
       text-align: center;
     }
+
     .card-btn {
-      width: 80%;
-      margin: 15px;
-      padding: 10px;
-      background-color:#ECFDFF;
-      color: blue;
-      border-radius: 10px;
+      width: 90%;
+      padding: 12px;
+      background-color: #ECFDFF;
+      color: #007bff;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
       text-align: center;
-      box-shadow:2px 5px 10px rgba(0,0,0,0.5);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+      list-style: none;
     }
 
     .card-btn:hover {
-      background-color: #11B7EB;
+      background-color: #007bff;
       color: white;
-      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
     }
 
-    .navbar {
-
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 10px 20px;
-      border-radius: 5px;
-      font-size: 18px;
     
-    }
-    
-   .card {
-  width: 200px;
-  border: 5px solid white;
-  border-radius: 10px;
-  background-color: #11B7EB;
-  padding: 10px;
-}
-
-
-  
   </style>
 </head>
 <body>
- 
-  <div class="judul">
+  <div class="header">
+    <div class="judul">
+      Daftar Kunjungan
+    </div>
     <nav class="navbar">
-       Daftar Kunjungan 
-    <ul style="display: flex; list-style: none; justify-content: center; color: black; ">
-      <li style= "margin-right: 10px;">beranda</li>
-        <li style= "margin-right: 10px;">jurusan</li>
-        <li style= "margin-right: 10px">tentang</li>
-        <li style= "margin-right: 10 px;">hubungi kami</li>
-    </ul>
-
-     
-    
- </div>
-  <div class="container"></div>
- <div class="card">
-    <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
-    <h3 class="card-tittle">
-      Endrico Rovsans Kurnia 
-    </h3>
-    <p class="card-subtitle">
-      @endricorovsanz
-    </p>
-
-    <button class="card-btn">KUNJUNGI</button>
-
+      <ul>
+        <li><a href="www.google.com">Beranda</a></li>
+        <li><a href="www.google.com">Jurusan</a></li>
+        <li><a href="www.google.com">Tentang</a></li>
+        <li><a href="www.google.com">Hubungi Kami</a></li>
+      </ul>
+    </nav>
   </div>
 
-  </div>
-  <div class="card">
-    <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
-    <h3 class="card-tittle">
-      Endrico Rovsans Kurnia 
-    </h3>
-    <p class="card-subtitle">
-      @endricorovsanz
-    </p>
-
-    <button class="card-btn">KUNJUNGI</button>
-   </div>
+  <div class="container">
     <div class="card">
-    <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
-    <h3 class="card-tittle">
-      Endrico Rovsans Kurnia 
-    </h3>
-    <p class="card-subtitle">
-      @endricorovsanz
-    </p>
+      <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
+      <h3 class="card-title">Endrico Rovsans Kurnia</h3>
+      <p class="card-subtitle">@endricorovsanz</p>
+      <button class="card-btn"><a href="google.com">KUNJUNGI</a></button>
+    </div>
+    <div class="card">
+      <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
+      <h3 class="card-title">Endrico Rovsans Kurnia</h3>
+      <p class="card-subtitle">@endricorovsanz</p>
+      <button class="card-btn"><a href="google.com">KUNJUNGI</a></button>
+    </div>
+    <div class="card">
+      <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
+      <h3 class="card-title">Endrico Rovsans Kurnia</h3>
+      <p class="card-subtitle">@endricorovsanz</p>
+      <button class="card-btn"><a href="google.com">KUNJUNGI</a></button>
+    </div>
+    <div class="card">
+      <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
+      <h3 class="card-title">Endrico Rovsans Kurnia</h3>
+      <p class="card-subtitle">@endricorovsanz</p>
+      <button class="card-btn"><a href="google.com">KUNJUNGI</a></button>
+    </div>
+    <div class="card">
+      <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
+      <h3 class="card-title">Endrico Rovsans Kurnia</h3>
+      <p class="card-subtitle">@endricorovsanz</p>
+      <button class="card-btn"><a href="google.com">KUNJUNGI</a></button>
+    </div>
+    <div class="card">
+      <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
+      <h3 class="card-title">Endrico Rovsans Kurnia</h3>
+      <p class="card-subtitle">@endricorovsanz</p>
+      <button class="card-btn"><a href="google.com">KUNJUNGI</a></button>
+    </div>
+    <div class="card">
+      <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
+      <h3 class="card-title">Endrico Rovsans Kurnia</h3>
+      <p class="card-subtitle">@endricorovsanz</p>
+      <button class="card-btn"><a href="google.com">KUNJUNGI</a></button>
+    </div>
+    <div class="card">
+      <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
+      <h3 class="card-title">Endrico Rovsans Kurnia</h3>
+      <p class="card-subtitle">@endricorovsanz</p>
+      <button class="card-btn"><a href="google.com">KUNJUNGI</a></button>
+    </div>
+    <div class="card">
+      <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
+      <h3 class="card-title">Endrico Rovsans Kurnia</h3>
+      <p class="card-subtitle">@endricorovsanz</p>
+      <button class="card-btn"><a href="google.com">KUNJUNGI</a></button>
+    </div>
+    <div class="card">
+      <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
+      <h3 class="card-title">Endrico Rovsans Kurnia</h3>
+      <p class="card-subtitle">@endricorovsanz</p>
+      <button class="card-btn"><a href="google.com">KUNJUNGI</a></button>
+    </div>
+    <div class="card">
+      <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
+      <h3 class="card-title">Endrico Rovsans Kurnia</h3>
+      <p class="card-subtitle">@endricorovsanz</p>
+      <button class="card-btn"><a href="google.com">KUNJUNGI</a></button>
+    </div>
+    <div class="card">
+      <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
+      <h3 class="card-title">Endrico Rovsans Kurnia</h3>
+      <p class="card-subtitle">@endricorovsanz</p>
+      <button class="card-btn"><a href="google.com">KUNJUNGI</a></button>
+    </div>
+    <div class="card">
+      <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
+      <h3 class="card-title">Endrico Rovsans Kurnia</h3>
+      <p class="card-subtitle">@endricorovsanz</p>
+      <button class="card-btn"><a href="google.com">KUNJUNGI</a></button>
+    </div>
 
-    <button class="card-btn">KUNJUNGI</button>
 
+    
   </div>
-
-  </div>
-  <div class="card">
-    <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
-    <h3 class="card-tittle">
-      Endrico Rovsans Kurnia 
-    </h3>
-    <p class="card-subtitle">
-      @endricorovsanz
-    </p>
-
-    <button class="card-btn">KUNJUNGI</button>
-   </div>
-
- <div class="card">
-    <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
-    <h3 class="card-tittle">
-      Endrico Rovsans Kurnia 
-    </h3>
-    <p class="card-subtitle">
-      @endricorovsanz
-    </p>
-
-    <button class="card-btn">KUNJUNGI</button>
-
-  </div>
-
-  </div>
-  <div class="card">
-    <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
-    <h3 class="card-tittle">
-      Endrico Rovsans Kurnia 
-    </h3>
-    <p class="card-subtitle">
-      @endricorovsanz
-    </p>
-
-    <button class="card-btn">KUNJUNGI</button>
-   </div>
-
-
- <div class="card">
-    <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
-    <h3 class="card-tittle">
-      Endrico Rovsans Kurnia 
-    </h3>
-    <p class="card-subtitle">
-      @endricorovsanz
-    </p>
-
-    <button class="card-btn">KUNJUNGI</button>
-
-  </div>
-
-  </div>
-  <div class="card">
-    <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
-    <h3 class="card-tittle">
-      Endrico Rovsans Kurnia 
-    </h3>
-    <p class="card-subtitle">
-      @endricorovsanz
-    </p>
-
-    <button class="card-btn">KUNJUNGI</button>
-   </div>
-
- <div class="card">
-    <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
-    <h3 class="card-tittle">
-      Endrico Rovsans Kurnia 
-    </h3>
-    <p class="card-subtitle">
-      @endricorovsanz
-    </p>
-
-    <button class="card-btn">KUNJUNGI</button>
-
-  </div>
-
-  </div>
-  <div class="card">
-    <img src="Asset/img/LOGO PERMANEN .jpeg" class="card-img">
-    <h3 class="card-tittle">
-      Endrico Rovsans Kurnia 
-    </h3>
-    <p class="card-subtitle">
-      @endricorovsanz
-    </p>
-
-    <button class="card-btn">KUNJUNGI</button>
-   </div>
-
-
-
-
-  </div>
-
-
-  
-  
 </body>
 </html>
